@@ -23,29 +23,7 @@ I have experience with client-server architecture, MVC, dependency injection, as
 
 
 <h2>My Projects</h2>
-<h3 align="center">Eva Platformer</h3>
-<p align="center" text-align="center">Eva Platformer is a platformer game where you collect coins and keys. You play as the main character Eva. Gather all the coins and fight the enemies. </p>
 
-<!-- <img src="https://github.com/Aleksey-Kon/Aleksey-Kon/blob/main/evademo1.gif" height="150"></img> -->
-<div display="flex" align="center">
-    <img src="https://aleksey-kon-games.fsky.io/images/projects/eva/eva2.webp" height="210"></img>
-    <img src="https://aleksey-kon-games.fsky.io/images/projects/eva/eva1.webp" height="210"></img>
-    <img src="https://aleksey-kon-games.fsky.io/images/projects/eva/eva5.webp" height="210"></img>
-    <img src="https://aleksey-kon-games.fsky.io/images/projects/eva/eva3.webp" height="210"></img>
-</div>
-
-<div align="center">
-    <a href="https://store.steampowered.com/app/3176450/Eva_Platformer">
-    <img
-        width="180"
-        src="https://img.shields.io/badge/View_on_Steam-0d1117?style=for-the-badge&logo=steam&logoColor=white"
-        alt="View on Steam"
-    />
-</a>
-</a>
-</div>
-
-<br>
 
 <h2 align="center">📱 White List Test</h2>
 
@@ -62,6 +40,7 @@ I have experience with client-server architecture, MVC, dependency injection, as
         alt="White List Test"
     />
 </div>
+
 
 <br>
 
@@ -111,6 +90,31 @@ I have experience with client-server architecture, MVC, dependency injection, as
 <div align="center">
 <a href="https://github.com/Aleksey-Kon/white-list-test/releases">
     <img width="130" src="https://img.shields.io/badge/Download-0d1117?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</div>
+
+<br>
+
+
+<h2 align="center">Eva Platformer</h2>
+<p align="center" text-align="center">Eva Platformer is a platformer game where you collect coins and keys. You play as the main character Eva. Gather all the coins and fight the enemies. </p>
+
+<!-- <img src="https://github.com/Aleksey-Kon/Aleksey-Kon/blob/main/evademo1.gif" height="150"></img> -->
+<div display="flex" align="center">
+    <img src="https://aleksey-kon-games.fsky.io/images/projects/eva/eva2.webp" height="210"></img>
+    <img src="https://aleksey-kon-games.fsky.io/images/projects/eva/eva1.webp" height="210"></img>
+    <img src="https://aleksey-kon-games.fsky.io/images/projects/eva/eva5.webp" height="210"></img>
+    <img src="https://aleksey-kon-games.fsky.io/images/projects/eva/eva3.webp" height="210"></img>
+</div>
+
+<div align="center">
+    <a href="https://store.steampowered.com/app/3176450/Eva_Platformer">
+    <img
+        width="180"
+        src="https://img.shields.io/badge/View_on_Steam-0d1117?style=for-the-badge&logo=steam&logoColor=white"
+        alt="View on Steam"
+    />
+</a>
 </a>
 </div>
 
