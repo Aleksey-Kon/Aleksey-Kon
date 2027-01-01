@@ -96,6 +96,69 @@ I have experience with client-server architecture, MVC, dependency injection, as
 <br>
 
 
+<h2 align="center">🎬 English Video Teacher</h2>
+
+<p align="center">
+    <strong>English Video Teacher</strong> is an Android app for learning English
+    offline with movies and TV shows saved on your phone.
+    <br>
+    Built with React Native, TypeScript and Kotlin.
+</p>
+
+<div align="center">
+    <img
+        src="https://raw.githubusercontent.com/Aleksey-Kon/eng-video-teacher/master/.assets/player.png"
+        width="250"
+        alt="Video player with English and Russian subtitles"
+    />
+    <img
+        src="https://raw.githubusercontent.com/Aleksey-Kon/eng-video-teacher/master/.assets/quiz-fragment.png"
+        width="250"
+        alt="Video quiz with four translations of a line of dialogue"
+    />
+</div>
+
+<br>
+
+<h4 align="center">✨ Features</h4>
+
+<div align="center">
+
+• Tap any word in the subtitles to see its meaning
+
+• Replay each line in English and Russian
+
+• Practice with four quiz modes, including full-sentence translation
+
+• Track your vocabulary with color-coded subtitles
+
+• Export flashcards to Anki with examples from your videos
+
+</div>
+
+<div align="center">
+    <a href="https://github.com/Aleksey-Kon/eng-video-teacher">
+        <img
+            src="https://github-stats-extended.vercel.app/api/pin/?username=Aleksey-Kon&repo=eng-video-teacher"
+            alt="English Video Teacher on GitHub"
+        />
+    </a>
+</div>
+
+<div align="center">
+    <a href="https://github.com/Aleksey-Kon/eng-video-teacher/releases/latest">
+        <img
+            width="130"
+            src="https://img.shields.io/badge/Download-0d1117?style=for-the-badge&logo=github&logoColor=white"
+            alt="Download APK"
+        />
+    </a>
+</div>
+
+<br>
+
+
+
 <h2 align="center">Eva Platformer</h2>
 <p align="center" text-align="center">Eva Platformer is a platformer game where you collect coins and keys. You play as the main character Eva. Gather all the coins and fight the enemies. </p>
 
