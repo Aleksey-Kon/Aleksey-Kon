@@ -47,7 +47,6 @@ I have experience with client-server architecture, MVC, dependency injection, as
 
 
 
-
 <h4 align="center" text-align="center">✨ Features</h4>
 
 <div align="center">
